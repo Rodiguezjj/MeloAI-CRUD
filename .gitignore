@@ -1,0 +1,8 @@
+# Compilados y archivos del IDE
+target/
+nbproject/private/
+*.class
+
+# Credenciales: no se suben al repositorio
+.env
+*.local.properties
